@@ -1,0 +1,6 @@
+URL: http://localhost:8000/api/test | Status: 200
+URL: https://httpbin.org/get | Status: 200
+URL: http://localhost:8000/api/test | Status: 200
+URL: https://httpbin.org/basic-auth/user/pass | Status: 401
+URL: https://httpbin.org/get | Status: 200
+URL: https://jsonplaceholder.typicode.com/posts/1 | Status: 200
